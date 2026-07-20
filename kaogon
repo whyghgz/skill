@@ -1,0 +1,4 @@
+D:\claude code\gongkao-skill
+git remote add origin https://github.com/whyghgz/skill.git
+git branch -M main
+git push -u origin main
